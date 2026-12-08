@@ -124,7 +124,7 @@ Human-in-the-loop blog generator/
 ### Prerequisites
 
 - Python 3.10 or newer (3.12 recommended)
-- A free [Groq API key](https://console.groq.com/keys)
+- A [Groq API key](https://console.groq.com/keys)
 - Jupyter (for running `blog.ipynb`), e.g. `pip install jupyter`
 
 ### Installation
